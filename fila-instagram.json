@@ -54,5 +54,61 @@
   "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/relogio-de-luz.mp4",
   "legenda": "Você paga por luz que nem usa? Abre o relógio. ⚡🔍\n\nDentro do relógio de luz antigo, um disco de alumínio gira sem parar. Duas bobinas criam campos magnéticos que empurram o disco (uma no caminho da sua energia, outra medindo a voltagem) e um ímã faz o contrário, freando. Quanto mais energia a casa pede, mais rápido o disco gira, e as engrenagens contam as voltas em quilowatts-hora. O relógio digital faz o mesmo com sensor, chip e uma luz que pisca.\n\nVocê paga potência vezes tempo: uma hora de chuveiro gasta mais que três semanas de lâmpada LED acesa. Para conferir, desligue tudo e veja se o relógio para. Conta estranha? Peça a aferição à distribuidora e nunca mexa no lacre. Você já foi olhar o seu relógio de luz?\n\n#brasilpordentro #comofunciona #relogiodeluz #contadeluz #economiadeenergia",
   "status": "aprovado"
+ },
+ {
+  "id": "seu-ze-01",
+  "titulo": "31 - Seu Ze Ep 1 - Disjuntor",
+  "data": "2026-11-24",
+  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-01.mp4",
+  "legenda": "Seu Zé, eletricista • Ep. 1\nO disjuntor cai toda vez que liga o chuveiro? A culpa não é dele. ⚡🔧\n\nDentro do disjuntor tem uma lâmina de dois metais colados. Quando passa corrente alta por muito tempo, ela esquenta, entorta, solta a trava e o contato abre. Um chuveiro de 7.500 W em 220 V puxa cerca de 34 amperes, e o disjuntor existe para proteger o fio dentro da parede, não o chuveiro.\n\nTrocar por um disjuntor maior faz ele parar de cair, mas o fio fino continua esquentando até derreter e pegar fogo. Se o disjuntor cai sempre, chame um eletricista. Cheiro de queimado ou fio quente? Pare de usar na hora. Qual o próximo chamado que você quer ver o Seu Zé resolver?\n\n#brasilpordentro #comofunciona #disjuntor #chuveiroeletrico #eletricista",
+  "status": "aprovado"
+ },
+ {
+  "id": "seu-ze-02",
+  "titulo": "32 - Seu Ze Ep 2 - Choquinho no chuveiro",
+  "data": "2026-11-25",
+  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-02.mp4",
+  "legenda": "Seu Zé, eletricista • Ep. 2\nChoquinho no registro do chuveiro NÃO é normal. ⚡🚿\n\nQuando a resistência ou uma emenda velha vaza, a corrente escapa e procura o caminho mais fácil até o chão. Com o fio terra (o verde e amarelo) ligado, ela corre por ele. Sem o terra, o caminho é a sua mão molhada no registro. E o disjuntor não te salva: ele protege o fio, não você.\n\nLevou choque, mesmo pequeno? Pare de usar o chuveiro e chame um eletricista para conferir o aterramento. Nunca teste com a mão. O seu chuveiro já deu choquinho?\n\n#brasilpordentro #comofunciona #chuveiroeletrico #fioterra #eletricista",
+  "status": "aprovado"
+ },
+ {
+  "id": "seu-ze-03",
+  "titulo": "33 - Seu Ze Ep 3 - Benjamim derretido",
+  "data": "2026-11-26",
+  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-03.mp4",
+  "legenda": "Seu Zé, eletricista • Ep. 3\nO benjamim atrás da sua TV pode estar derretendo agora. 🔌🔥\n\nO benjamim multiplica as entradas, mas não a capacidade da tomada. Todas as correntes se somam no mesmo ponto: só um aquecedor puxa uns 12 amperes, e o plugue de 10 A já passa do limite. Com encaixe frouxo, a corrente passa por uma área pequena, a lâmina vira brasa e o plástico escorre. E o disjuntor nem percebe, porque ele protege o fio da parede.\n\nAquecedor, air fryer e ferro vão direto na tomada da parede, nunca no benjamim. Tomada morna ou cheiro de plástico? Desligue e chame um eletricista. Quantas coisas estão ligadas no seu benjamim?\n\n#brasilpordentro #comofunciona #benjamim #tomada #eletricista",
+  "status": "aprovado"
+ },
+ {
+  "id": "seu-ze-04",
+  "titulo": "34 - Seu Ze Ep 4 - Lampada queimando",
+  "data": "2026-11-27",
+  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-04.mp4",
+  "legenda": "Seu Zé, eletricista • Ep. 4\nA lâmpada queima sempre no mesmo lugar? A culpada não é ela. 💡🔥\n\nLuminária fechada prende o calor: ele entra e não sai, e a eletrônica da lâmpada sofre. Com o tempo, o calor também judia do bocal: o contato oxida, fica verde e preto, vira ponto quente e solta faísca. Aí o plástico amolece, escurece e escorre, num ciclo de calor, oxidação e mais calor, e a lâmpada nova apaga de novo.\n\nBocal verde, preto ou derretido? Desligue o disjuntor e chame um eletricista. E nunca use lâmpada com mais watts do que a luminária indica. Na sua casa tem aquele ponto que queima tudo?\n\n#brasilpordentro #comofunciona #lampada #luminaria #eletricista",
+  "status": "aprovado"
+ },
+ {
+  "id": "seu-ze-05",
+  "titulo": "35 - Seu Ze Ep 5 - Conta de luz dobrou",
+  "data": "2026-11-28",
+  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-05.mp4",
+  "legenda": "Seu Zé, eletricista • Ep. 5\nSua conta de luz dobrou? O relógio de luz entrega o culpado. 🕵️⚡\n\nDentro do relógio, uma bobina empurra o disco e um ímã freia: quanto mais aparelho ligado, mais rápido ele gira. O teste do Seu Zé: desliga tudo, liga um aparelho por vez e olha o disco. O chuveiro é forte, mas liga pouco. No exemplo, 5.500 W por meia hora gasta menos que um ar-condicionado velho de 1.200 W ligado oito horas por noite.\n\nDesligue tudo, olhe o relógio, ligue um por vez e confira a bandeira na conta. Nunca abra o relógio: ele é lacrado pela distribuidora. Qual aparelho você acha que é o vilão da sua casa?\n\n#brasilpordentro #comofunciona #contadeluz #relogiodeluz #eletricista",
+  "status": "aprovado"
+ },
+ {
+  "id": "seu-ze-06",
+  "titulo": "36 - Seu Ze Ep 6 - Carregador quente",
+  "data": "2026-11-29",
+  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-06.mp4",
+  "legenda": "Seu Zé, eletricista • Ep. 6\nCarregador quente na tomada sem celular: gasta luz? É perigo? 🔌🌡️\n\nDentro do carregador mora uma fonte chaveada: uma chave liga e desliga milhares de vezes por segundo para baixar a tomada para 5 volts. Nada converte perfeito, e o que sobra vira calor. Morno é normal, e em espera ele gasta centavos por ano. O perigo é o falsificado: igualzinho por fora, mas em alguns casos vem sem nenhuma proteção, esquenta demais e pode causar incêndio.\n\nCheiro de queimado, zumbido, plástico mole ou quente sem celular? Tire da tomada. Compre de loja séria, com selo de homologação, e troque cabo amassado. O seu carregador fica morno ou quente?\n\n#brasilpordentro #comofunciona #carregador #celular #eletricista",
+  "status": "aprovado"
+ },
+ {
+  "id": "seu-ze-07",
+  "titulo": "37 - Seu Ze Ep 7 - Ar no 17",
+  "data": "2026-11-30",
+  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-07.mp4",
+  "legenda": "Seu Zé, eletricista • Ep. 7\nAr no 17 gela mais rápido? Não. E ainda pode gastar mais. ❄️🧊\n\nO controle não manda velocidade, manda uma meta, tipo linha de chegada. Um sensor mede o ar da sala, a placa compara com a meta e o compressor faz o frio. O ar sai igualmente gelado no 17 e no 23: as duas salas chegam nos 23 graus juntas. A diferença é que no 23 o compressor alivia, e no 17 ele segue forçando sem parar.\n\nDeixe entre 23 e 25, filtro limpo e ventilador baixo. Gelando pouco ou barulho estranho? Chame um técnico e não mexa por dentro. Em quanto o seu ar fica? Conta aqui!\n\n#brasilpordentro #comofunciona #arcondicionado #economiadeenergia #eletricista",
+  "status": "aprovado"
  }
 ]
