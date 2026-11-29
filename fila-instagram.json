@@ -1,114 +1,186 @@
 [
- {
-  "id": "airfryer",
-  "titulo": "24 - Airfryer",
-  "data": "2026-11-17",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/airfryer.mp4",
-  "legenda": "Sua airfryer não frita. Ela assa com vento quente. 🍟🔥\n\nLá em cima fica a resistência, que esquenta o ar, e logo abaixo um ventilador empurra esse ar em alta velocidade numa câmara pequena. O cesto de grade deixa o vento passar por baixo também, e a gordura pinga na gaveta, longe da comida. O ar seco leva a água da superfície embora e, sem água, a casca doura e fica crocante.\n\nSó que dourar demais forma acrilamida, substância que os especialistas mandam evitar em excesso. Tire a batata quando estiver amarelo-dourada, vire no meio do preparo e limpe o cesto depois de cada uso. Qual o tom da sua batata: amarela ou escura?\n\n#brasilpordentro #comofunciona #airfryer #cozinha #dicasdecasa",
-  "status": "aprovado"
- },
- {
-  "id": "ventilador",
-  "titulo": "25 - Ventilador",
-  "data": "2026-11-18",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/ventilador.mp4",
-  "legenda": "Seu ventilador não esfria o quarto. E ligado vazio, só gasta energia. 🌀💸\n\nPor dentro, a energia da tomada passa por uma bobina de cobre que vira ímã e faz o eixo girar. O eixo gira a hélice, e a hélice só empurra o ar: o vento sai na mesma temperatura do quarto. O alívio acontece na sua pele, porque o vento renova o ar junto do corpo e acelera a evaporação do suor, que leva calor embora.\n\nNum quarto vazio ninguém sua, então o ventilador não refresca ninguém e o motor ainda esquenta um pouco. Desligue ao sair, use a menor velocidade que der conforto e aponte o vento pra você. Você deixa o ventilador ligado quando sai do quarto?\n\n#brasilpordentro #comofunciona #ventilador #calor #economiadeenergia",
-  "status": "aprovado"
- },
- {
-  "id": "carregador-na-tomada",
-  "titulo": "26 - Carregador na tomada",
-  "data": "2026-11-19",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/carregador-na-tomada.mp4",
-  "legenda": "Seu carregador, sem celular, gasta energia. Mas quanto? 🔌💸\n\nDentro dele tem uma fonte que transforma a tomada em cinco volts: o retificador endireita a energia, uma chave liga e desliga milhares de vezes por segundo e o transformador baixa a força. Sem celular, a saída fica parada, mas o circuito continua ligado, esperando, e essa espera consome de um décimo a meio watt.\n\nNa conta do ano, um carregador sozinho custa cerca de oitenta centavos. O peso de verdade está no conjunto em espera: TV, decoder e videogame gastam bem mais. Use uma régua com botão para desligar tudo de uma vez e prefira carregador homologado pela Anatel, porque o pirata esquenta. Quantos carregadores ficam plugados aí?\n\n#brasilpordentro #comofunciona #carregador #contadeluz #economiadeenergia",
-  "status": "aprovado"
- },
- {
-  "id": "lampada",
-  "titulo": "27 - Lampada",
-  "data": "2026-11-20",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/lampada.mp4",
-  "legenda": "Essa lâmpada queima sempre no mesmo lugar, e o culpado não é ela. 💡🔥\n\nTem três suspeitos. O primeiro é o calor preso na luminária fechada: o ar quente não sai, a poeira vira cobertor e a placa eletrônica do LED envelhece rápido. O segundo é o soquete: com o tempo o contato oxida, a corrente passa apertada, faísca e o ponto esquenta até o plástico amolecer. O terceiro é a lâmpada antiga, que afina e rompe num ponto fraco do filamento.\n\nDesligue o disjuntor, espere esfriar e olhe o bocal. Verde, preto ou derretido? Chame um eletricista. Use lâmpada própria para luminária fechada e tire a poeira. Qual cômodo da sua casa queima mais lâmpada?\n\n#brasilpordentro #comofunciona #lampada #eletricidade #segurancaeletrica",
-  "status": "aprovado"
- },
- {
-  "id": "sifao-da-pia",
-  "titulo": "28 - Sifao da pia",
-  "data": "2026-11-21",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/sifao-da-pia.mp4",
-  "legenda": "Esse cheiro não é sujeira. É esgoto entrando na sua cozinha. 🚰🤢\n\nDebaixo da pia, uma curva em U chamada sifão guarda água parada, que funciona como tampa: o gás do esgoto bate nela e não passa. Toda vez que você usa a pia, a água nova empurra a velha e a curva enche de novo. O cheiro aparece quando essa tampa falha: pia pouco usada (a água evapora no calor), junta frouxa, gordura presa na curva ou sifão sanfonado esticado, que perde a curva e não guarda água.\n\nPia parada? Abra a torneira por trinta segundos para encher a curva. Confira se o tubo faz a curva e limpe a gordura. Nunca misture água sanitária com desentupidor, e se o cheiro estiver em vários cômodos, chame um encanador. Qual pia da sua casa tem esse cheiro?\n\n#brasilpordentro #comofunciona #sifao #cozinha #dicasdecasa",
-  "status": "aprovado"
- },
- {
-  "id": "maquina-de-lavar",
-  "titulo": "29 - Maquina de lavar",
-  "data": "2026-11-22",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/maquina-de-lavar.mp4",
-  "legenda": "Sua máquina de lavar pula na centrifugação? Ela não está quebrada. 🌀🧺\n\nDentro dela, um cesto furado gira dentro de uma cuba. Quando acelera, a água é jogada contra a parede do cesto e escapa pelos furos até o ralo. O problema começa quando a roupa se junta de um lado só: esse bolo pesado sai do centro e o cesto balança. Quem segura a balançada são as molas e os amortecedores, que esticam e comprimem como a suspensão de um carro.\n\nOs culpados mais comuns são carga desigual (um edredom encharcado sozinho), pés desnivelados e parafusos de transporte esquecidos em máquina nova. Pause, espalhe a roupa e confira o nível dos pés. Se continuar pulando com barulho metálico, chame a assistência técnica. A sua também anda pela lavanderia?\n\n#brasilpordentro #comofunciona #maquinadelavar #lavanderia #dicasdecasa",
-  "status": "aprovado"
- },
- {
-  "id": "relogio-de-luz",
-  "titulo": "30 - Relogio de luz",
-  "data": "2026-11-23",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/relogio-de-luz.mp4",
-  "legenda": "Você paga por luz que nem usa? Abre o relógio. ⚡🔍\n\nDentro do relógio de luz antigo, um disco de alumínio gira sem parar. Duas bobinas criam campos magnéticos que empurram o disco (uma no caminho da sua energia, outra medindo a voltagem) e um ímã faz o contrário, freando. Quanto mais energia a casa pede, mais rápido o disco gira, e as engrenagens contam as voltas em quilowatts-hora. O relógio digital faz o mesmo com sensor, chip e uma luz que pisca.\n\nVocê paga potência vezes tempo: uma hora de chuveiro gasta mais que três semanas de lâmpada LED acesa. Para conferir, desligue tudo e veja se o relógio para. Conta estranha? Peça a aferição à distribuidora e nunca mexa no lacre. Você já foi olhar o seu relógio de luz?\n\n#brasilpordentro #comofunciona #relogiodeluz #contadeluz #economiadeenergia",
-  "status": "aprovado"
- },
- {
-  "id": "seu-ze-01",
-  "titulo": "31 - Seu Ze Ep 1 - Disjuntor",
-  "data": "2026-11-24",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-01.mp4",
-  "legenda": "Seu Zé, eletricista • Ep. 1\nO disjuntor cai toda vez que liga o chuveiro? A culpa não é dele. ⚡🔧\n\nDentro do disjuntor tem uma lâmina de dois metais colados. Quando passa corrente alta por muito tempo, ela esquenta, entorta, solta a trava e o contato abre. Um chuveiro de 7.500 W em 220 V puxa cerca de 34 amperes, e o disjuntor existe para proteger o fio dentro da parede, não o chuveiro.\n\nTrocar por um disjuntor maior faz ele parar de cair, mas o fio fino continua esquentando até derreter e pegar fogo. Se o disjuntor cai sempre, chame um eletricista. Cheiro de queimado ou fio quente? Pare de usar na hora. Qual o próximo chamado que você quer ver o Seu Zé resolver?\n\n#brasilpordentro #comofunciona #disjuntor #chuveiroeletrico #eletricista",
-  "status": "aprovado"
- },
- {
-  "id": "seu-ze-02",
-  "titulo": "32 - Seu Ze Ep 2 - Choquinho no chuveiro",
-  "data": "2026-11-25",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-02.mp4",
-  "legenda": "Seu Zé, eletricista • Ep. 2\nChoquinho no registro do chuveiro NÃO é normal. ⚡🚿\n\nQuando a resistência ou uma emenda velha vaza, a corrente escapa e procura o caminho mais fácil até o chão. Com o fio terra (o verde e amarelo) ligado, ela corre por ele. Sem o terra, o caminho é a sua mão molhada no registro. E o disjuntor não te salva: ele protege o fio, não você.\n\nLevou choque, mesmo pequeno? Pare de usar o chuveiro e chame um eletricista para conferir o aterramento. Nunca teste com a mão. O seu chuveiro já deu choquinho?\n\n#brasilpordentro #comofunciona #chuveiroeletrico #fioterra #eletricista",
-  "status": "aprovado"
- },
- {
-  "id": "seu-ze-03",
-  "titulo": "33 - Seu Ze Ep 3 - Benjamim derretido",
-  "data": "2026-11-26",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-03.mp4",
-  "legenda": "Seu Zé, eletricista • Ep. 3\nO benjamim atrás da sua TV pode estar derretendo agora. 🔌🔥\n\nO benjamim multiplica as entradas, mas não a capacidade da tomada. Todas as correntes se somam no mesmo ponto: só um aquecedor puxa uns 12 amperes, e o plugue de 10 A já passa do limite. Com encaixe frouxo, a corrente passa por uma área pequena, a lâmina vira brasa e o plástico escorre. E o disjuntor nem percebe, porque ele protege o fio da parede.\n\nAquecedor, air fryer e ferro vão direto na tomada da parede, nunca no benjamim. Tomada morna ou cheiro de plástico? Desligue e chame um eletricista. Quantas coisas estão ligadas no seu benjamim?\n\n#brasilpordentro #comofunciona #benjamim #tomada #eletricista",
-  "status": "aprovado"
- },
- {
-  "id": "seu-ze-04",
-  "titulo": "34 - Seu Ze Ep 4 - Lampada queimando",
-  "data": "2026-11-27",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-04.mp4",
-  "legenda": "Seu Zé, eletricista • Ep. 4\nA lâmpada queima sempre no mesmo lugar? A culpada não é ela. 💡🔥\n\nLuminária fechada prende o calor: ele entra e não sai, e a eletrônica da lâmpada sofre. Com o tempo, o calor também judia do bocal: o contato oxida, fica verde e preto, vira ponto quente e solta faísca. Aí o plástico amolece, escurece e escorre, num ciclo de calor, oxidação e mais calor, e a lâmpada nova apaga de novo.\n\nBocal verde, preto ou derretido? Desligue o disjuntor e chame um eletricista. E nunca use lâmpada com mais watts do que a luminária indica. Na sua casa tem aquele ponto que queima tudo?\n\n#brasilpordentro #comofunciona #lampada #luminaria #eletricista",
-  "status": "aprovado"
- },
- {
-  "id": "seu-ze-05",
-  "titulo": "35 - Seu Ze Ep 5 - Conta de luz dobrou",
-  "data": "2026-11-28",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-05.mp4",
-  "legenda": "Seu Zé, eletricista • Ep. 5\nSua conta de luz dobrou? O relógio de luz entrega o culpado. 🕵️⚡\n\nDentro do relógio, uma bobina empurra o disco e um ímã freia: quanto mais aparelho ligado, mais rápido ele gira. O teste do Seu Zé: desliga tudo, liga um aparelho por vez e olha o disco. O chuveiro é forte, mas liga pouco. No exemplo, 5.500 W por meia hora gasta menos que um ar-condicionado velho de 1.200 W ligado oito horas por noite.\n\nDesligue tudo, olhe o relógio, ligue um por vez e confira a bandeira na conta. Nunca abra o relógio: ele é lacrado pela distribuidora. Qual aparelho você acha que é o vilão da sua casa?\n\n#brasilpordentro #comofunciona #contadeluz #relogiodeluz #eletricista",
-  "status": "aprovado"
- },
- {
-  "id": "seu-ze-06",
-  "titulo": "36 - Seu Ze Ep 6 - Carregador quente",
-  "data": "2026-11-29",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-06.mp4",
-  "legenda": "Seu Zé, eletricista • Ep. 6\nCarregador quente na tomada sem celular: gasta luz? É perigo? 🔌🌡️\n\nDentro do carregador mora uma fonte chaveada: uma chave liga e desliga milhares de vezes por segundo para baixar a tomada para 5 volts. Nada converte perfeito, e o que sobra vira calor. Morno é normal, e em espera ele gasta centavos por ano. O perigo é o falsificado: igualzinho por fora, mas em alguns casos vem sem nenhuma proteção, esquenta demais e pode causar incêndio.\n\nCheiro de queimado, zumbido, plástico mole ou quente sem celular? Tire da tomada. Compre de loja séria, com selo de homologação, e troque cabo amassado. O seu carregador fica morno ou quente?\n\n#brasilpordentro #comofunciona #carregador #celular #eletricista",
-  "status": "aprovado"
- },
- {
-  "id": "seu-ze-07",
-  "titulo": "37 - Seu Ze Ep 7 - Ar no 17",
-  "data": "2026-11-30",
-  "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-07.mp4",
-  "legenda": "Seu Zé, eletricista • Ep. 7\nAr no 17 gela mais rápido? Não. E ainda pode gastar mais. ❄️🧊\n\nO controle não manda velocidade, manda uma meta, tipo linha de chegada. Um sensor mede o ar da sala, a placa compara com a meta e o compressor faz o frio. O ar sai igualmente gelado no 17 e no 23: as duas salas chegam nos 23 graus juntas. A diferença é que no 23 o compressor alivia, e no 17 ele segue forçando sem parar.\n\nDeixe entre 23 e 25, filtro limpo e ventilador baixo. Gelando pouco ou barulho estranho? Chame um técnico e não mexa por dentro. Em quanto o seu ar fica? Conta aqui!\n\n#brasilpordentro #comofunciona #arcondicionado #economiadeenergia #eletricista",
-  "status": "aprovado"
- }
+  {
+    "id": "airfryer",
+    "titulo": "24 - Airfryer",
+    "data": "2026-11-17",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/airfryer.mp4",
+    "legenda": "Sua airfryer não frita. Ela assa com vento quente. 🍟🔥\n\nLá em cima fica a resistência, que esquenta o ar, e logo abaixo um ventilador empurra esse ar em alta velocidade numa câmara pequena. O cesto de grade deixa o vento passar por baixo também, e a gordura pinga na gaveta, longe da comida. O ar seco leva a água da superfície embora e, sem água, a casca doura e fica crocante.\n\nSó que dourar demais forma acrilamida, substância que os especialistas mandam evitar em excesso. Tire a batata quando estiver amarelo-dourada, vire no meio do preparo e limpe o cesto depois de cada uso. Qual o tom da sua batata: amarela ou escura?\n\n#brasilpordentro #comofunciona #airfryer #cozinha #dicasdecasa",
+    "status": "aprovado"
+  },
+  {
+    "id": "ventilador",
+    "titulo": "25 - Ventilador",
+    "data": "2026-11-18",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/ventilador.mp4",
+    "legenda": "Seu ventilador não esfria o quarto. E ligado vazio, só gasta energia. 🌀💸\n\nPor dentro, a energia da tomada passa por uma bobina de cobre que vira ímã e faz o eixo girar. O eixo gira a hélice, e a hélice só empurra o ar: o vento sai na mesma temperatura do quarto. O alívio acontece na sua pele, porque o vento renova o ar junto do corpo e acelera a evaporação do suor, que leva calor embora.\n\nNum quarto vazio ninguém sua, então o ventilador não refresca ninguém e o motor ainda esquenta um pouco. Desligue ao sair, use a menor velocidade que der conforto e aponte o vento pra você. Você deixa o ventilador ligado quando sai do quarto?\n\n#brasilpordentro #comofunciona #ventilador #calor #economiadeenergia",
+    "status": "aprovado"
+  },
+  {
+    "id": "carregador-na-tomada",
+    "titulo": "26 - Carregador na tomada",
+    "data": "2026-11-19",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/carregador-na-tomada.mp4",
+    "legenda": "Seu carregador, sem celular, gasta energia. Mas quanto? 🔌💸\n\nDentro dele tem uma fonte que transforma a tomada em cinco volts: o retificador endireita a energia, uma chave liga e desliga milhares de vezes por segundo e o transformador baixa a força. Sem celular, a saída fica parada, mas o circuito continua ligado, esperando, e essa espera consome de um décimo a meio watt.\n\nNa conta do ano, um carregador sozinho custa cerca de oitenta centavos. O peso de verdade está no conjunto em espera: TV, decoder e videogame gastam bem mais. Use uma régua com botão para desligar tudo de uma vez e prefira carregador homologado pela Anatel, porque o pirata esquenta. Quantos carregadores ficam plugados aí?\n\n#brasilpordentro #comofunciona #carregador #contadeluz #economiadeenergia",
+    "status": "aprovado"
+  },
+  {
+    "id": "lampada",
+    "titulo": "27 - Lampada",
+    "data": "2026-11-20",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/lampada.mp4",
+    "legenda": "Essa lâmpada queima sempre no mesmo lugar, e o culpado não é ela. 💡🔥\n\nTem três suspeitos. O primeiro é o calor preso na luminária fechada: o ar quente não sai, a poeira vira cobertor e a placa eletrônica do LED envelhece rápido. O segundo é o soquete: com o tempo o contato oxida, a corrente passa apertada, faísca e o ponto esquenta até o plástico amolecer. O terceiro é a lâmpada antiga, que afina e rompe num ponto fraco do filamento.\n\nDesligue o disjuntor, espere esfriar e olhe o bocal. Verde, preto ou derretido? Chame um eletricista. Use lâmpada própria para luminária fechada e tire a poeira. Qual cômodo da sua casa queima mais lâmpada?\n\n#brasilpordentro #comofunciona #lampada #eletricidade #segurancaeletrica",
+    "status": "aprovado"
+  },
+  {
+    "id": "sifao-da-pia",
+    "titulo": "28 - Sifao da pia",
+    "data": "2026-11-21",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/sifao-da-pia.mp4",
+    "legenda": "Esse cheiro não é sujeira. É esgoto entrando na sua cozinha. 🚰🤢\n\nDebaixo da pia, uma curva em U chamada sifão guarda água parada, que funciona como tampa: o gás do esgoto bate nela e não passa. Toda vez que você usa a pia, a água nova empurra a velha e a curva enche de novo. O cheiro aparece quando essa tampa falha: pia pouco usada (a água evapora no calor), junta frouxa, gordura presa na curva ou sifão sanfonado esticado, que perde a curva e não guarda água.\n\nPia parada? Abra a torneira por trinta segundos para encher a curva. Confira se o tubo faz a curva e limpe a gordura. Nunca misture água sanitária com desentupidor, e se o cheiro estiver em vários cômodos, chame um encanador. Qual pia da sua casa tem esse cheiro?\n\n#brasilpordentro #comofunciona #sifao #cozinha #dicasdecasa",
+    "status": "aprovado"
+  },
+  {
+    "id": "maquina-de-lavar",
+    "titulo": "29 - Maquina de lavar",
+    "data": "2026-11-22",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/maquina-de-lavar.mp4",
+    "legenda": "Sua máquina de lavar pula na centrifugação? Ela não está quebrada. 🌀🧺\n\nDentro dela, um cesto furado gira dentro de uma cuba. Quando acelera, a água é jogada contra a parede do cesto e escapa pelos furos até o ralo. O problema começa quando a roupa se junta de um lado só: esse bolo pesado sai do centro e o cesto balança. Quem segura a balançada são as molas e os amortecedores, que esticam e comprimem como a suspensão de um carro.\n\nOs culpados mais comuns são carga desigual (um edredom encharcado sozinho), pés desnivelados e parafusos de transporte esquecidos em máquina nova. Pause, espalhe a roupa e confira o nível dos pés. Se continuar pulando com barulho metálico, chame a assistência técnica. A sua também anda pela lavanderia?\n\n#brasilpordentro #comofunciona #maquinadelavar #lavanderia #dicasdecasa",
+    "status": "aprovado"
+  },
+  {
+    "id": "relogio-de-luz",
+    "titulo": "30 - Relogio de luz",
+    "data": "2026-11-23",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/relogio-de-luz.mp4",
+    "legenda": "Você paga por luz que nem usa? Abre o relógio. ⚡🔍\n\nDentro do relógio de luz antigo, um disco de alumínio gira sem parar. Duas bobinas criam campos magnéticos que empurram o disco (uma no caminho da sua energia, outra medindo a voltagem) e um ímã faz o contrário, freando. Quanto mais energia a casa pede, mais rápido o disco gira, e as engrenagens contam as voltas em quilowatts-hora. O relógio digital faz o mesmo com sensor, chip e uma luz que pisca.\n\nVocê paga potência vezes tempo: uma hora de chuveiro gasta mais que três semanas de lâmpada LED acesa. Para conferir, desligue tudo e veja se o relógio para. Conta estranha? Peça a aferição à distribuidora e nunca mexa no lacre. Você já foi olhar o seu relógio de luz?\n\n#brasilpordentro #comofunciona #relogiodeluz #contadeluz #economiadeenergia",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-01",
+    "titulo": "31 - Seu Ze Ep 1 - Disjuntor",
+    "data": "2026-11-24",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-01.mp4",
+    "legenda": "Seu Zé, eletricista • Ep. 1\nO disjuntor cai toda vez que liga o chuveiro? A culpa não é dele. ⚡🔧\n\nDentro do disjuntor tem uma lâmina de dois metais colados. Quando passa corrente alta por muito tempo, ela esquenta, entorta, solta a trava e o contato abre. Um chuveiro de 7.500 W em 220 V puxa cerca de 34 amperes, e o disjuntor existe para proteger o fio dentro da parede, não o chuveiro.\n\nTrocar por um disjuntor maior faz ele parar de cair, mas o fio fino continua esquentando até derreter e pegar fogo. Se o disjuntor cai sempre, chame um eletricista. Cheiro de queimado ou fio quente? Pare de usar na hora. Qual o próximo chamado que você quer ver o Seu Zé resolver?\n\n#brasilpordentro #comofunciona #disjuntor #chuveiroeletrico #eletricista",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-02",
+    "titulo": "32 - Seu Ze Ep 2 - Choquinho no chuveiro",
+    "data": "2026-11-25",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-02.mp4",
+    "legenda": "Seu Zé, eletricista • Ep. 2\nChoquinho no registro do chuveiro NÃO é normal. ⚡🚿\n\nQuando a resistência ou uma emenda velha vaza, a corrente escapa e procura o caminho mais fácil até o chão. Com o fio terra (o verde e amarelo) ligado, ela corre por ele. Sem o terra, o caminho é a sua mão molhada no registro. E o disjuntor não te salva: ele protege o fio, não você.\n\nLevou choque, mesmo pequeno? Pare de usar o chuveiro e chame um eletricista para conferir o aterramento. Nunca teste com a mão. O seu chuveiro já deu choquinho?\n\n#brasilpordentro #comofunciona #chuveiroeletrico #fioterra #eletricista",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-03",
+    "titulo": "33 - Seu Ze Ep 3 - Benjamim derretido",
+    "data": "2026-11-26",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-03.mp4",
+    "legenda": "Seu Zé, eletricista • Ep. 3\nO benjamim atrás da sua TV pode estar derretendo agora. 🔌🔥\n\nO benjamim multiplica as entradas, mas não a capacidade da tomada. Todas as correntes se somam no mesmo ponto: só um aquecedor puxa uns 12 amperes, e o plugue de 10 A já passa do limite. Com encaixe frouxo, a corrente passa por uma área pequena, a lâmina vira brasa e o plástico escorre. E o disjuntor nem percebe, porque ele protege o fio da parede.\n\nAquecedor, air fryer e ferro vão direto na tomada da parede, nunca no benjamim. Tomada morna ou cheiro de plástico? Desligue e chame um eletricista. Quantas coisas estão ligadas no seu benjamim?\n\n#brasilpordentro #comofunciona #benjamim #tomada #eletricista",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-04",
+    "titulo": "34 - Seu Ze Ep 4 - Lampada queimando",
+    "data": "2026-11-27",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-04.mp4",
+    "legenda": "Seu Zé, eletricista • Ep. 4\nA lâmpada queima sempre no mesmo lugar? A culpada não é ela. 💡🔥\n\nLuminária fechada prende o calor: ele entra e não sai, e a eletrônica da lâmpada sofre. Com o tempo, o calor também judia do bocal: o contato oxida, fica verde e preto, vira ponto quente e solta faísca. Aí o plástico amolece, escurece e escorre, num ciclo de calor, oxidação e mais calor, e a lâmpada nova apaga de novo.\n\nBocal verde, preto ou derretido? Desligue o disjuntor e chame um eletricista. E nunca use lâmpada com mais watts do que a luminária indica. Na sua casa tem aquele ponto que queima tudo?\n\n#brasilpordentro #comofunciona #lampada #luminaria #eletricista",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-05",
+    "titulo": "35 - Seu Ze Ep 5 - Conta de luz dobrou",
+    "data": "2026-11-28",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-05.mp4",
+    "legenda": "Seu Zé, eletricista • Ep. 5\nSua conta de luz dobrou? O relógio de luz entrega o culpado. 🕵️⚡\n\nDentro do relógio, uma bobina empurra o disco e um ímã freia: quanto mais aparelho ligado, mais rápido ele gira. O teste do Seu Zé: desliga tudo, liga um aparelho por vez e olha o disco. O chuveiro é forte, mas liga pouco. No exemplo, 5.500 W por meia hora gasta menos que um ar-condicionado velho de 1.200 W ligado oito horas por noite.\n\nDesligue tudo, olhe o relógio, ligue um por vez e confira a bandeira na conta. Nunca abra o relógio: ele é lacrado pela distribuidora. Qual aparelho você acha que é o vilão da sua casa?\n\n#brasilpordentro #comofunciona #contadeluz #relogiodeluz #eletricista",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-06",
+    "titulo": "36 - Seu Ze Ep 6 - Carregador quente",
+    "data": "2026-11-29",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-06.mp4",
+    "legenda": "Seu Zé, eletricista • Ep. 6\nCarregador quente na tomada sem celular: gasta luz? É perigo? 🔌🌡️\n\nDentro do carregador mora uma fonte chaveada: uma chave liga e desliga milhares de vezes por segundo para baixar a tomada para 5 volts. Nada converte perfeito, e o que sobra vira calor. Morno é normal, e em espera ele gasta centavos por ano. O perigo é o falsificado: igualzinho por fora, mas em alguns casos vem sem nenhuma proteção, esquenta demais e pode causar incêndio.\n\nCheiro de queimado, zumbido, plástico mole ou quente sem celular? Tire da tomada. Compre de loja séria, com selo de homologação, e troque cabo amassado. O seu carregador fica morno ou quente?\n\n#brasilpordentro #comofunciona #carregador #celular #eletricista",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-07",
+    "titulo": "37 - Seu Ze Ep 7 - Ar no 17",
+    "data": "2026-11-30",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-07.mp4",
+    "legenda": "Seu Zé, eletricista • Ep. 7\nAr no 17 gela mais rápido? Não. E ainda pode gastar mais. ❄️🧊\n\nO controle não manda velocidade, manda uma meta, tipo linha de chegada. Um sensor mede o ar da sala, a placa compara com a meta e o compressor faz o frio. O ar sai igualmente gelado no 17 e no 23: as duas salas chegam nos 23 graus juntas. A diferença é que no 23 o compressor alivia, e no 17 ele segue forçando sem parar.\n\nDeixe entre 23 e 25, filtro limpo e ventilador baixo. Gelando pouco ou barulho estranho? Chame um técnico e não mexa por dentro. Em quanto o seu ar fica? Conta aqui!\n\n#brasilpordentro #comofunciona #arcondicionado #economiadeenergia #eletricista",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-01",
+    "titulo": "38 - Seu Ze Pedreiro Ep 1 - Fundacao",
+    "data": "2026-11-30",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-01.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 1\nA casa do vizinho rachou ao meio. O erro está na parte que ninguém vê. 🧱⚠️\n\nAntes da parede vem o pé da casa: estaca e linha marcam o lugar, abre a vala, brita no fundo, forma de madeira, ferro com estribo e concreto. Essa é a viga baldrame, que espalha o peso da parede no chão por igual. O Valdir pulou tudo e subiu a parede direto na terra: quando um lado do chão cede, a parede quebra na diagonal.\n\nRachadura inclinada não é massa seca, é sinal de chão cedendo. Se rachou assim e está abrindo, chame um engenheiro: quem calcula a fundação é ele. Tem rachadura inclinada aí? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #construcao #rachadura",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-02",
+    "titulo": "39 - Seu Ze Pedreiro Ep 2 - Parede manchada",
+    "data": "2026-12-01",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-02.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 2\nO Valdir pinta o rodapé toda semana… e a mancha volta de baixo pra cima. 🎨💧\n\nA água não vem da parede: vem do chão. Ela sobe pelos furinhos do concreto e do tijolo, como num pavio, e leva sal junto. Lá em cima ela evapora, o sal fica e empurra a tinta. Por isso a tinta estufa e o pó branco aparece. Na obra da Dona Cida, o Seu Zé passa a barreira em cima do baldrame antes do primeiro tijolo: a água do chão para ali.\n\nMancha em faixa na base da parede costuma ser água do chão; mancha num ponto só pode ser cano, chuva ou condensação. Pintar por cima não resolve: chame um profissional para achar a origem. Sua parede mancha assim? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #impermeabilizacao #umidade",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-03",
+    "titulo": "40 - Seu Ze Pedreiro Ep 3 - Pilar e viga",
+    "data": "2026-12-01",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-03.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 3\nO pilar do Valdir estufou e o ferro enferrujado ficou à mostra. Por que tem ferro dentro do concreto? 🏗️🔩\n\nConcreto parece pedra, mas só aguenta bem o aperto. Quando uma viga carrega peso, a parte de baixo estica e o concreto sozinho trinca. O ferro dentro segura esse puxão. No pilar, os ferros em pé e os estribos em volta funcionam como uma cinta, e o concreto por fora protege o ferro da água e da ferrugem.\n\nFerro aparecendo e concreto soltando é sinal de alerta: não é só passar massa por cima. Chame um engenheiro para avaliar a estrutura. Já viu ferro aparecendo na sua casa? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #concreto #construcao",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-04",
+    "titulo": "41 - Seu Ze Pedreiro Ep 4 - Parede alinhadinha",
+    "data": "2026-12-02",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-04.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 4\nA parede do Valdir ficou alinhadinha… e mesmo assim rachou. O erro é justamente o \"bonito\". 🧱📏\n\nTijolo empilhado um em cima do outro forma uma junta reta de cima a baixo: é ali que a parede abre. Na obra da Dona Cida, o Seu Zé desencontra as fiadas, cada tijolo apoiado em dois de baixo, e o peso se espalha. Antes de cada fiada: linha esticada, nível para ficar na horizontal, prumo para ficar em pé e argamassa na medida.\n\nIsso vale para parede comum de casa. Rachadura descendo pela junta é sinal de alerta: chame um profissional para avaliar. Suas juntas estão alinhadas ou desencontradas? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #alvenaria #construcao",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-05",
+    "titulo": "42 - Seu Ze Pedreiro Ep 5 - Verga e contraverga",
+    "data": "2026-12-02",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-05.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 5\nA janela nova do Valdir rachou no canto antes mesmo de ficar pronta. Faltou uma peça que ninguém vê. 🪟🧱\n\nParede sem janela leva o peso reto até o chão. Quando você abre o vão, o peso contorna o buraco e aperta nos cantos. Por isso a Dona Cida ganha uma contraverga embaixo da janela e uma verga em cima: vigas curtas de concreto com ferro, que passam do vão dos dois lados e jogam o peso para longe do canto.\n\nTrinca inclinada no canto da janela que abre e cresce não se resolve com massa: chame um engenheiro, que é quem descobre a causa. Tem trinca no canto da sua janela? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #verga #construcao",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-06",
+    "titulo": "43 - Seu Ze Pedreiro Ep 6 - Parede que descasca",
+    "data": "2026-12-03",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-06.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 6\nO Valdir pintou a parede semana passada e ela já está caindo em pedaço. O problema não é a tinta. 🎨🧱\n\nRevestimento de parede tem três camadas: o chapisco, massa jogada que deixa a parede áspera e dá garra; o emboço, que acerta o prumo e deixa a parede reta; e o reboco, massa fina pronta pra pintura. Entre uma e outra, a massa precisa curar. O Valdir pulou o chapisco e pintou com pressa.\n\nBata o nó do dedo na parede: som oco é massa solta. Não pinte por cima, chame um pedreiro pra avaliar. A sua parede soou oco? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #reboco #construcao",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-07",
+    "titulo": "44 - Seu Ze Pedreiro Ep 7 - Laje com barriga",
+    "data": "2026-12-03",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-07.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 7\nO Valdir tirou a escora porque o concreto \"já tinha endurecido\". Resultado: a laje fez barriga. 🏗️\n\nNa obra da Dona Cida, as vigotas vão de parede a parede, as lajotas entram entre elas só como enchimento, e a escora sobe no meio do vão segurando tudo. Depois vem a ferragem e o concreto, que seca e ganha força aos poucos. Duro não é o mesmo que forte o bastante: quem diz a hora de tirar a escora é o engenheiro, e ela sai aos poucos.\n\nTeto fazendo barriga ou trincando? Chame um engenheiro, quem calcula a laje é ele. Já viu teto com barriga? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #laje #construcao",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-08",
+    "titulo": "45 - Seu Ze Pedreiro Ep 8 - Piso oco",
+    "data": "2026-12-04",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-08.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 8\nO piso novo do Valdir soa oco, e uma peça levantou sozinha. Embaixo dela tem mais ar do que argamassa. 🔨\n\nPrimeiro vem o contrapiso, que nivela o chão e leva caimento pro ralo, e ele precisa curar. Depois a argamassa colante, riscada com a desempenadeira dentada; peça grande pede dupla colagem, com argamassa também no verso. O Valdir deixou a argamassa secar na superfície e a peça ficou sobre montinhos e ar.\n\nBata o dedo nos pisos da sua casa: se soar oco, chame um profissional. O seu piso soa oco? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #piso #construcao",
+    "status": "aprovado"
+  },
+  {
+    "id": "seu-ze-pedreiro-09",
+    "titulo": "46 - Seu Ze Pedreiro Ep 9 - Goteira",
+    "data": "2026-12-04",
+    "video_url": "https://diocliin.github.io/brasilpordentro-videos/videos/seu-ze-pedreiro-09.mp4",
+    "legenda": "Seu Zé, pedreiro • Ep. 9\nTá pingando na sala do Valdir, e o telhado é novo. A telha não quebrou: o problema é o ângulo. 🏠💧\n\nNo quartinho da Dona Cida, os pontaletes sobem da laje e seguram as terças (a mais alta é a cumeeira). Dos caibros vêm as ripas, com a distância que a telha pede, e a inclinação também segue a mínima do fabricante. As telhas entram de baixo pra cima, a de cima cobrindo a de baixo, e a calha leva a chuva pro cano. O Valdir deixou o telhado quase deitado: com pouca queda, a água volta por baixo da telha.\n\nGoteira em casa? Não suba no telhado: chame um profissional pra ver telha, calha e inclinação. Tem goteira aí? Conta nos comentários!\n\n#brasilpordentro #comofunciona #pedreiro #telhado #construcao",
+    "status": "aprovado"
+  }
 ]
